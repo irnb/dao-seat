@@ -18,7 +18,7 @@ And yet the most important coordination problem of our time — governing oursel
 
 ## Where This Starts
 
-Iran is on the verge of something.
+A new Iran is taking shape.
 
 A new generation — connected, educated, and politically awake — is pushing against 
 a system that was never built to hear them. They know what they want. They say it 
